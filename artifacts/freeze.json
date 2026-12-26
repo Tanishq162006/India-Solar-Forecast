@@ -1,0 +1,82 @@
+{
+  "frozen_at_utc": "2026-12-26 18:54:55.766026+00:00",
+  "config_sha256": "c792ffc95f8a12dc54c2417526d71c559e95dba07f6a57e4f62416ccdc59ec2a",
+  "models_sha256": "50ad5f4dcd1b8b1e40d111eec45401ade3e8d44280d0dc972ce1e9bb1041b1b6",
+  "code_sha256": {
+    "data.py": "ac5f08df08d05189c2565cf59bdad88effb40a801728060e9cc0466a51f7ae91",
+    "features.py": "29ccbafa80116cc6c594791a09af3670f7b586d6961a307ca8ffec360e94b28e",
+    "models.py": "d061ed85fbfe4a1809fd40b7b05ded738be52da04a32eba7b4867b295be6ca23",
+    "pipeline.py": "2096dd76afbd580a34e2b11be404db69401248f0611e7bb5ae4cb79513d39d14"
+  },
+  "weather": true,
+  "baseline": "scaled_persistence",
+  "cv_mae": {
+    "hgb_lag": 2370.0143262850333,
+    "hgb_wx": 2173.6705742606296,
+    "hgb_wx8": 2110.6214703044943,
+    "median7": 2559.6837069505323,
+    "persistence": 2411.8267157169694,
+    "ridge_lag": 2397.862229208099,
+    "ridge_wx": 2204.8219501998897,
+    "scaled_persistence": 2407.643899947778
+  },
+  "params": {
+    "hgb_lag": {
+      "learning_rate": 0.05,
+      "max_iter": 200,
+      "max_leaf_nodes": 4,
+      "min_samples_leaf": 150
+    },
+    "hgb_wx": {
+      "learning_rate": 0.05,
+      "max_iter": 200,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 60
+    },
+    "hgb_wx8": {
+      "learning_rate": 0.05,
+      "max_iter": 200,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 60
+    },
+    "median7": {},
+    "persistence": {},
+    "ridge_lag": {
+      "alpha": 30
+    },
+    "ridge_wx": {
+      "alpha": 30
+    },
+    "scaled_persistence": {}
+  },
+  "calibration_shift": {
+    "hgb_lag": {
+      "10": -0.05404653386548933,
+      "20": -0.058163703585499785,
+      "33": -0.0522651710298159,
+      "50": -0.03795691547154574,
+      "90": 0.02040460691422314
+    },
+    "hgb_wx": {
+      "10": -0.06378401202995364,
+      "20": -0.06540966423911025,
+      "33": -0.05271115360371379,
+      "50": -0.04293785513876351,
+      "90": 0.018576660777930413
+    }
+  },
+  "n_fit_rows": 4277,
+  "fit_dates": [
+    "2024-01-16 00:00:00",
+    "2024-10-30 00:00:00"
+  ],
+  "n_calibration_rows": 767,
+  "calibration_dates": [
+    "2024-11-01 00:00:00",
+    "2024-12-30 00:00:00"
+  ],
+  "weather_days_dev": [
+    351,
+    351
+  ]
+}

@@ -1,0 +1,175 @@
+model,features,params,cv_mae
+ridge,lags,"{""alpha"": 3}",2415.422752219443
+ridge,lags,"{""alpha"": 10}",2402.678769758983
+ridge,lags,"{""alpha"": 30}",2396.4012941930673
+ridge,lags,"{""alpha"": 100}",2398.314164882805
+ridge,lags,"{""alpha"": 300}",2432.277310196666
+ridge,lags,"{""alpha"": 1000}",2540.881544489826
+ridge,weather3,"{""alpha"": 3}",2271.129680746763
+ridge,weather3,"{""alpha"": 10}",2233.2999959488307
+ridge,weather3,"{""alpha"": 30}",2207.2413750011333
+ridge,weather3,"{""alpha"": 100}",2206.774299635065
+ridge,weather3,"{""alpha"": 300}",2261.293698403358
+ridge,weather3,"{""alpha"": 1000}",2429.2771980344833
+ridge,weather8,"{""alpha"": 3}",2111.780492763059
+ridge,weather8,"{""alpha"": 10}",2056.8347800468664
+ridge,weather8,"{""alpha"": 30}",2026.64045111714
+ridge,weather8,"{""alpha"": 100}",2070.0215060929672
+ridge,weather8,"{""alpha"": 300}",2211.6143616736804
+ridge,weather8,"{""alpha"": 1000}",2421.518093196555
+lasso,lags,"{""alpha"": 0.001}",2406.7695831404994
+lasso,lags,"{""alpha"": 0.003}",2399.496627558011
+lasso,lags,"{""alpha"": 0.01}",2446.0832926090998
+lasso,lags,"{""alpha"": 0.03}",2648.753660337783
+lasso,lags,"{""alpha"": 0.06}",2844.899502462671
+lasso,lags,"{""alpha"": 0.1}",2955.1367710176464
+lasso,weather3,"{""alpha"": 0.001}",2250.365904998389
+lasso,weather3,"{""alpha"": 0.003}",2243.4651079365503
+lasso,weather3,"{""alpha"": 0.01}",2275.629432860234
+lasso,weather3,"{""alpha"": 0.03}",2515.984215377997
+lasso,weather3,"{""alpha"": 0.06}",2825.5034346623847
+lasso,weather3,"{""alpha"": 0.1}",2955.1367710176464
+lasso,weather8,"{""alpha"": 0.001}",2078.660550157649
+lasso,weather8,"{""alpha"": 0.003}",2075.1780443115895
+lasso,weather8,"{""alpha"": 0.01}",2186.354549363769
+lasso,weather8,"{""alpha"": 0.03}",2469.4387171853054
+lasso,weather8,"{""alpha"": 0.06}",2790.4436445618094
+lasso,weather8,"{""alpha"": 0.1}",2961.929703227433
+knn,lags,"{""n_neighbors"": 5, ""weights"": ""uniform""}",2696.4524716432256
+knn,lags,"{""n_neighbors"": 5, ""weights"": ""distance""}",2684.532562582522
+knn,lags,"{""n_neighbors"": 10, ""weights"": ""uniform""}",2614.9735480145923
+knn,lags,"{""n_neighbors"": 10, ""weights"": ""distance""}",2604.1524006836544
+knn,lags,"{""n_neighbors"": 20, ""weights"": ""uniform""}",2571.0215342950296
+knn,lags,"{""n_neighbors"": 20, ""weights"": ""distance""}",2559.6928102754614
+knn,lags,"{""n_neighbors"": 40, ""weights"": ""uniform""}",2570.122932449195
+knn,lags,"{""n_neighbors"": 40, ""weights"": ""distance""}",2552.0333230322617
+knn,weather3,"{""n_neighbors"": 5, ""weights"": ""uniform""}",2907.038759264349
+knn,weather3,"{""n_neighbors"": 5, ""weights"": ""distance""}",2894.514557631221
+knn,weather3,"{""n_neighbors"": 10, ""weights"": ""uniform""}",2734.907476742143
+knn,weather3,"{""n_neighbors"": 10, ""weights"": ""distance""}",2727.874818566803
+knn,weather3,"{""n_neighbors"": 20, ""weights"": ""uniform""}",2623.8977571647006
+knn,weather3,"{""n_neighbors"": 20, ""weights"": ""distance""}",2618.0157537938317
+knn,weather3,"{""n_neighbors"": 40, ""weights"": ""uniform""}",2654.278401861071
+knn,weather3,"{""n_neighbors"": 40, ""weights"": ""distance""}",2637.8827589396733
+knn,weather8,"{""n_neighbors"": 5, ""weights"": ""uniform""}",3297.1789975349448
+knn,weather8,"{""n_neighbors"": 5, ""weights"": ""distance""}",3284.9227233336874
+knn,weather8,"{""n_neighbors"": 10, ""weights"": ""uniform""}",3225.783168220156
+knn,weather8,"{""n_neighbors"": 10, ""weights"": ""distance""}",3215.113906434533
+knn,weather8,"{""n_neighbors"": 20, ""weights"": ""uniform""}",3221.153648023661
+knn,weather8,"{""n_neighbors"": 20, ""weights"": ""distance""}",3207.628196401548
+knn,weather8,"{""n_neighbors"": 40, ""weights"": ""uniform""}",3229.0435288818917
+knn,weather8,"{""n_neighbors"": 40, ""weights"": ""distance""}",3218.223268438498
+svr,lags,"{""C"": 0.3, ""gamma"": 0.003, ""epsilon"": 0.02}",2330.9388980147014
+svr,lags,"{""C"": 0.3, ""gamma"": 0.01, ""epsilon"": 0.02}",2394.4338013992005
+svr,lags,"{""C"": 1, ""gamma"": 0.003, ""epsilon"": 0.02}",2324.3142962605148
+svr,lags,"{""C"": 1, ""gamma"": 0.01, ""epsilon"": 0.02}",2402.4787157824753
+svr,lags,"{""C"": 3, ""gamma"": 0.003, ""epsilon"": 0.02}",2337.302287621835
+svr,lags,"{""C"": 3, ""gamma"": 0.01, ""epsilon"": 0.02}",2410.84298542528
+svr,lags,"{""C"": 10, ""gamma"": 0.003, ""epsilon"": 0.02}",2358.782759804583
+svr,lags,"{""C"": 10, ""gamma"": 0.01, ""epsilon"": 0.02}",2433.749995726846
+svr,weather3,"{""C"": 0.3, ""gamma"": 0.003, ""epsilon"": 0.02}",2139.5879445304586
+svr,weather3,"{""C"": 0.3, ""gamma"": 0.01, ""epsilon"": 0.02}",2297.167253716668
+svr,weather3,"{""C"": 1, ""gamma"": 0.003, ""epsilon"": 0.02}",2158.015906146703
+svr,weather3,"{""C"": 1, ""gamma"": 0.01, ""epsilon"": 0.02}",2404.4259057896757
+svr,weather3,"{""C"": 3, ""gamma"": 0.003, ""epsilon"": 0.02}",2224.5620421703943
+svr,weather3,"{""C"": 3, ""gamma"": 0.01, ""epsilon"": 0.02}",2564.2555481709987
+svr,weather3,"{""C"": 10, ""gamma"": 0.003, ""epsilon"": 0.02}",2351.688311950595
+svr,weather3,"{""C"": 10, ""gamma"": 0.01, ""epsilon"": 0.02}",2785.562640186592
+svr,weather8,"{""C"": 0.3, ""gamma"": 0.003, ""epsilon"": 0.02}",1961.2220891906265
+svr,weather8,"{""C"": 0.3, ""gamma"": 0.01, ""epsilon"": 0.02}",2269.7560016185366
+svr,weather8,"{""C"": 1, ""gamma"": 0.003, ""epsilon"": 0.02}",1985.2073543284394
+svr,weather8,"{""C"": 1, ""gamma"": 0.01, ""epsilon"": 0.02}",2320.1281953980315
+svr,weather8,"{""C"": 3, ""gamma"": 0.003, ""epsilon"": 0.02}",2084.761427716083
+svr,weather8,"{""C"": 3, ""gamma"": 0.01, ""epsilon"": 0.02}",2461.927098155287
+svr,weather8,"{""C"": 10, ""gamma"": 0.003, ""epsilon"": 0.02}",2190.409539510837
+svr,weather8,"{""C"": 10, ""gamma"": 0.01, ""epsilon"": 0.02}",2625.6553681126566
+forest,lags,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2424.5335555372035
+forest,lags,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2446.118453202425
+forest,lags,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2403.551571361151
+forest,lags,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2415.5261514227577
+forest,lags,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2375.611097231854
+forest,lags,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2375.972533503246
+forest,lags,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2352.0997818339943
+forest,lags,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2353.6700090744835
+forest,weather3,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2166.014891523701
+forest,weather3,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2179.733149705705
+forest,weather3,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2152.2588496013177
+forest,weather3,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2151.121179460631
+forest,weather3,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2141.9622541594804
+forest,weather3,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2146.0245172059076
+forest,weather3,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2148.606284496823
+forest,weather3,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2146.14548544938
+forest,weather8,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2141.4640183251104
+forest,weather8,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2125.5564896019846
+forest,weather8,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2125.5890419283255
+forest,weather8,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2112.139397249667
+forest,weather8,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2102.4517308419977
+forest,weather8,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2100.150029830036
+forest,weather8,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2119.3519288928533
+forest,weather8,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2086.1308458551057
+extra,lags,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2413.8695166282514
+extra,lags,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2440.2491970257233
+extra,lags,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2386.129774117381
+extra,lags,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2398.755215836044
+extra,lags,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2377.648543320669
+extra,lags,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2371.4946812782837
+extra,lags,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2376.0068489700857
+extra,lags,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2358.96066426866
+extra,weather3,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2221.0080603743554
+extra,weather3,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2199.166654071264
+extra,weather3,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2207.7599304289292
+extra,weather3,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2182.2303830428955
+extra,weather3,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2200.7724605927997
+extra,weather3,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2171.851604099264
+extra,weather3,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2238.860847097884
+extra,weather3,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2198.231574141186
+extra,weather8,"{""min_samples_leaf"": 2, ""max_features"": 0.33}",2243.5382765519466
+extra,weather8,"{""min_samples_leaf"": 2, ""max_features"": 0.7}",2211.16478444566
+extra,weather8,"{""min_samples_leaf"": 5, ""max_features"": 0.33}",2224.877566526409
+extra,weather8,"{""min_samples_leaf"": 5, ""max_features"": 0.7}",2171.755555310298
+extra,weather8,"{""min_samples_leaf"": 10, ""max_features"": 0.33}",2232.7925447955795
+extra,weather8,"{""min_samples_leaf"": 10, ""max_features"": 0.7}",2171.4414237613632
+extra,weather8,"{""min_samples_leaf"": 20, ""max_features"": 0.33}",2252.94525726393
+extra,weather8,"{""min_samples_leaf"": 20, ""max_features"": 0.7}",2182.496248047823
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2401.518396450461
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2407.5018659614357
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2395.182956925189
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2404.6760263852816
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2376.7838060594677
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2375.0327828003506
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2403.0623011358593
+hgb,lags,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2406.482648200413
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2247.1650449183016
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2257.850193158525
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2200.718273661583
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2236.73682092625
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2176.5407670263417
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2181.125800101566
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2180.91409872801
+hgb,weather3,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2203.50304934197
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2282.943657194976
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2271.164928085546
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2196.0200152589414
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 100, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2187.2407835232557
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 60}",2198.861520789272
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 150}",2168.3280033377578
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 60}",2130.9584281690745
+hgb,weather8,"{""learning_rate"": 0.05, ""max_iter"": 200, ""max_leaf_nodes"": 7, ""min_samples_leaf"": 150}",2144.5709444347644
+mlp,lags,"{""hidden_layer_sizes"": [16], ""alpha"": 0.1}",2430.265538441522
+mlp,lags,"{""hidden_layer_sizes"": [16], ""alpha"": 1.0}",2364.2862024857272
+mlp,lags,"{""hidden_layer_sizes"": [32], ""alpha"": 0.1}",2435.3605184530293
+mlp,lags,"{""hidden_layer_sizes"": [32], ""alpha"": 1.0}",2344.8281624831598
+mlp,lags,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 0.1}",2440.9672573399553
+mlp,lags,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 1.0}",2394.537459533065
+mlp,weather3,"{""hidden_layer_sizes"": [16], ""alpha"": 0.1}",2253.2633333302447
+mlp,weather3,"{""hidden_layer_sizes"": [16], ""alpha"": 1.0}",2150.8359438364323
+mlp,weather3,"{""hidden_layer_sizes"": [32], ""alpha"": 0.1}",2408.133780130718
+mlp,weather3,"{""hidden_layer_sizes"": [32], ""alpha"": 1.0}",2157.026225770248
+mlp,weather3,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 0.1}",2385.149034830648
+mlp,weather3,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 1.0}",2248.2474447806703
+mlp,weather8,"{""hidden_layer_sizes"": [16], ""alpha"": 0.1}",2123.7185562002055
+mlp,weather8,"{""hidden_layer_sizes"": [16], ""alpha"": 1.0}",1988.8071068560798
+mlp,weather8,"{""hidden_layer_sizes"": [32], ""alpha"": 0.1}",2218.2172203193613
+mlp,weather8,"{""hidden_layer_sizes"": [32], ""alpha"": 1.0}",2037.4110959442974
+mlp,weather8,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 0.1}",2206.3728779315834
+mlp,weather8,"{""hidden_layer_sizes"": [32, 16], ""alpha"": 1.0}",2063.518163096499

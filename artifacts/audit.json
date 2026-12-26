@@ -1,0 +1,30 @@
+{
+  "rows": 12984,
+  "first": "2024-01-01 00:00:00",
+  "last": "2025-06-24 23:00:00",
+  "footer_rows": 6,
+  "negative": 499,
+  "negative_pct": 3.8431916204559458,
+  "zero": 202,
+  "min_mw": -69.76,
+  "max_mw": 64701.19,
+  "workbook_sha256": "482dad0c4d47a4e6ed284e41a3b1f5005c397ca149ea5bba121b111e7ed79467",
+  "flags": {
+    "negative": 499,
+    "night_implausible": 111,
+    "stuck": 60,
+    "spike": 135,
+    "implausible": 182,
+    "eligible": 12303
+  },
+  "flags_daylight": {
+    "negative": 0,
+    "night_implausible": 0,
+    "stuck": 31,
+    "spike": 31,
+    "implausible": 50,
+    "eligible": 6983
+  },
+  "max_night_reading_mw": 64300.61,
+  "daylight_rows": 7033
+}

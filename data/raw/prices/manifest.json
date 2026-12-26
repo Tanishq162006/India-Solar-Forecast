@@ -1,0 +1,184 @@
+{
+  "Additional_Information_by_Country.csv": {
+    "accessed_utc": "2026-12-26T19:17:14Z",
+    "bytes": 5478,
+    "licence": "CC BY 4.0, doi:10.17632/s54n4tyyz4.3",
+    "sha256": "96e42ea05097f3f0c2925a39be9c3f697d626727fc6aac3a345a58924f4d3d42",
+    "url": "https://data.mendeley.com/public-files/datasets/s54n4tyyz4/files/e0ba78d7-1c69-4af8-92e9-32087fcd3bea/file_downloaded"
+  },
+  "India_IEX_2024.csv": {
+    "accessed_utc": "2026-12-26T19:17:08Z",
+    "bytes": 1015487,
+    "licence": "CC BY 4.0, doi:10.17632/s54n4tyyz4.3",
+    "sha256": "8c3dfcbc89cd4012e91952d114b989c5d2ce479f171ccae0111a3ecd4e01e4cf",
+    "url": "https://data.mendeley.com/public-files/datasets/s54n4tyyz4/files/f39323c3-1eaa-4add-a87b-7652a8bdb198/file_downloaded"
+  },
+  "India_IEX_2025.csv": {
+    "accessed_utc": "2026-12-26T19:17:11Z",
+    "bytes": 418772,
+    "licence": "CC BY 4.0, doi:10.17632/s54n4tyyz4.3",
+    "sha256": "37e7a9e2b012214a04da09faba7fbb8a16ee856e619a6434107e0fe8a9b3d4ab",
+    "url": "https://data.mendeley.com/public-files/datasets/s54n4tyyz4/files/4f538b76-74a2-440a-a700-faa0ffe1488b/file_downloaded"
+  },
+  "cerc_mmc_2024-01.pdf": {
+    "accessed_utc": "2026-12-26T19:17:24Z",
+    "bytes": 1623082,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "c97480ad59e45293cfd6d179e3c3a90ec66dd0429f1bf0e164c7dd2e470bfa47",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20January%202024.pdf"
+  },
+  "cerc_mmc_2024-01.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:29Z",
+    "bytes": 133883,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "3b2b35615064813760011c26142f66f9c93b3d000fa9b659c047cd8756c1f423",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Jan%202024.xlsx"
+  },
+  "cerc_mmc_2024-02.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:33Z",
+    "bytes": 175153,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "1be8d6e71044e37f570c759f37cc9d5526f8bd729b1cb2d307bd0bd811cd071d",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Feb%202024%28W%29.xlsx"
+  },
+  "cerc_mmc_2024-03.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:38Z",
+    "bytes": 138862,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "73b97bcb45d732003c050e98c4b2d3d36338f0ba9ef72d499e1a579af34447c3",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Mar%202024.xlsx"
+  },
+  "cerc_mmc_2024-04.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:42Z",
+    "bytes": 142674,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "f0f7a0a0829d6c1e695239a33defa8afeb94c33e03cea8be44c82851edee382e",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Apr%202024.xlsx"
+  },
+  "cerc_mmc_2024-05.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:47Z",
+    "bytes": 141924,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "3cf97a4cc28748af5fe04e8d3d0bbbe57fd99181cae21ecbf574a5c8b984d704",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20May%202024.xlsx"
+  },
+  "cerc_mmc_2024-06.pdf": {
+    "accessed_utc": "2026-12-26T19:17:55Z",
+    "bytes": 2864668,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "0971195f731e66494b43fc0918ccf04a9a8e9296ce141a27c86d9ad9bfd3d7a5",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20June%202024.pdf"
+  },
+  "cerc_mmc_2024-06.xlsx": {
+    "accessed_utc": "2026-12-26T19:17:59Z",
+    "bytes": 143211,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "d3b7d4bc608d07678fa9664ae188d5ff8e7b2aa91cbcf4ad09f998cc0ddc394c",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20June%202024%20%28W%29.xlsx"
+  },
+  "cerc_mmc_2024-07.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:04Z",
+    "bytes": 145207,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "907936f382103618fa2fb233378e78430bf81a7514c755c08aa41b033f35de5b",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20July%202024.xlsx"
+  },
+  "cerc_mmc_2024-08.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:08Z",
+    "bytes": 179816,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "6a78835f486929891d8e20dce5d34231c2b7d7d6138d2248e32b39e3fb079cb9",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Aug%202024.xlsx"
+  },
+  "cerc_mmc_2024-09.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:13Z",
+    "bytes": 178079,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "7b52ac30444a81d79b01d89de00a220a37a0dcd04e94b454731edd7e8fea5e46",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20September%202024.xlsx"
+  },
+  "cerc_mmc_2024-10.pdf": {
+    "accessed_utc": "2026-12-26T19:18:21Z",
+    "bytes": 3410931,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "daebfa04d1fe94af63a4633077117721ff2a1b3f2dad955be4ca2ca699e20fae",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20on%20Short%20term%20market%20for%20October%202024.pdf"
+  },
+  "cerc_mmc_2024-10.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:26Z",
+    "bytes": 181218,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "1d253c19239ee736d3b07b85c2ea363b352288d1803d27f5dd8a39457fbd760f",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Oct%202024.xlsx"
+  },
+  "cerc_mmc_2024-11.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:31Z",
+    "bytes": 196595,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "2d0180abc3d868f51e340e7b200bcb076f903ddba46a510b7634b8776e5e9955",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Nov%202024.xlsx"
+  },
+  "cerc_mmc_2024-12.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:35Z",
+    "bytes": 201516,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "2efe6d884920712566c272afe2063a623cb7fd5c90388bf05e37a859e4b05898",
+    "url": "https://cercind.gov.in/2024/market_monitoring/MMC%20Report%20Dec%202024.xlsx"
+  },
+  "cerc_mmc_2025-01.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:43Z",
+    "bytes": 201788,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "41fc30de2fbe6e9d8a808d3995be1997ee4d223b8193949af0e3f51ae08f5434",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20Jan%202025.xlsx"
+  },
+  "cerc_mmc_2025-02.xlsx": {
+    "accessed_utc": "2026-12-26T19:18:48Z",
+    "bytes": 199499,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "8702548b384bd240dfeb2b279c0e96d73903aadb9a1e49ca7840b0aa92291a5f",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20Feb%202025.xlsx"
+  },
+  "cerc_mmc_2025-03.pdf": {
+    "accessed_utc": "2026-12-26T19:18:56Z",
+    "bytes": 2306823,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "d2b9fb839de6227e0e0f777c438350766efee5725ac54e53ea779e167d020f4a",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20on%20Short%20term%20market%20for%20March%202025.pdf"
+  },
+  "cerc_mmc_2025-03.xlsx": {
+    "accessed_utc": "2026-12-26T19:19:00Z",
+    "bytes": 207839,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "7d46921f307b5e358f59fd0ff1b0a8c837d82eceaf0e787e0564341f14a7ff5c",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20Mar%202025.xlsx"
+  },
+  "cerc_mmc_2025-04.xlsx": {
+    "accessed_utc": "2026-12-26T19:19:05Z",
+    "bytes": 218267,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "645948c4419532075b6b9d4951b4877b207065127c71c513d0c2f2d139d33bc1",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20APRIL%202025.xlsx"
+  },
+  "cerc_mmc_2025-05.pdf": {
+    "accessed_utc": "2026-12-26T19:19:14Z",
+    "bytes": 2713055,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "b04d1620c41eecee0881c132447aa4b05bf16c4ca7641c1d3c651f5875ac7bdf",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20on%20Short%20term%20market%20for%20May2025.pdf"
+  },
+  "cerc_mmc_2025-05.xlsx": {
+    "accessed_utc": "2026-12-26T19:19:19Z",
+    "bytes": 221886,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "adcd67bce25b88050a3c9a8de518cc41f256cb291b78a7a69856e14022bb601f",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20May%202025.xlsx"
+  },
+  "cerc_mmc_2025-06.xlsx": {
+    "accessed_utc": "2026-12-26T19:19:24Z",
+    "bytes": 225015,
+    "licence": "CERC: free use with due acknowledgement to CERC",
+    "sha256": "2a5b3d7ab607e6990e4a582c4f5751277ad43afbbe53f3228caf7de4c2bdede2",
+    "url": "https://cercind.gov.in/2025/market_monitoring/MMC%20Report%20June%202025.xlsx"
+  }
+}

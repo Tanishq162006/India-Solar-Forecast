@@ -1,0 +1,160 @@
+{
+  "gate1_field": {
+    "passed": true,
+    "sha256_local_live": [
+      "884f1b8bf41fadfd5118df6efcd92b89f6e4052c3a29948bd39ecd69ddc8cde9",
+      "884f1b8bf41fadfd5118df6efcd92b89f6e4052c3a29948bd39ecd69ddc8cde9"
+    ],
+    "byte_range": [
+      467977572,
+      468785694
+    ],
+    "bytes": 808123,
+    "last_modified": "Mon, 01 Jul 2024 03:44:23 GMT",
+    "local_live_published": {
+      "rajasthan": [
+        10.18,
+        10.18,
+        10.18
+      ],
+      "gujarat": [
+        0.42,
+        0.42,
+        0.42
+      ],
+      "tamil_nadu": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    }
+  },
+  "gate2_day": {
+    "passed": true,
+    "target": "2024-07-02",
+    "seconds": 3.9,
+    "days": 1,
+    "complete": 1,
+    "incomplete": {},
+    "availability_evidenced": 1,
+    "fields": 31,
+    "field_bytes": 24312140,
+    "idx_bytes": 701396,
+    "latest_last_modified_minus_run_h": 3.79,
+    "physical": {
+      "bins": 128,
+      "negative_bins": 2,
+      "min_raw_bin": -0.03999999999999204,
+      "flagged_negative_bins": 0,
+      "max_bin": 922.8599999999999,
+      "bins_over_1400": 0,
+      "dark_bins": 13,
+      "max_dark_bin": 0.040000000000020464,
+      "dark_bins_over_1": 0,
+      "max_clearness_toa_over_50": 0.723936324973768,
+      "bins_above_toa": 0,
+      "unfetched_bins": 8,
+      "unfetched_not_dark": 0,
+      "peak_hour_min": 10,
+      "peak_hour_max": 13,
+      "tcdc_min": 15.600000000000001,
+      "tcdc_max": 100.0,
+      "t2m_c_min": 22.587866210937534,
+      "t2m_c_max": 39.50195515950526,
+      "hourly_rows": 120,
+      "hourly_nan": 0
+    }
+  },
+  "gate3_sample": {
+    "passed": true,
+    "targets": [
+      "2024-01-02",
+      "2024-02-10",
+      "2024-03-15",
+      "2024-04-20",
+      "2024-05-25",
+      "2024-06-15",
+      "2024-08-10",
+      "2024-09-20",
+      "2024-10-15",
+      "2024-12-25"
+    ],
+    "seconds": 28.9,
+    "days": 10,
+    "complete": 10,
+    "incomplete": {},
+    "availability_evidenced": 10,
+    "fields": 310,
+    "field_bytes": 248027468,
+    "idx_bytes": 7014015,
+    "latest_last_modified_minus_run_h": 3.96,
+    "physical": {
+      "bins": 1280,
+      "negative_bins": 39,
+      "min_raw_bin": -0.060000000000002274,
+      "flagged_negative_bins": 0,
+      "max_bin": 1029.9799999999998,
+      "bins_over_1400": 0,
+      "dark_bins": 229,
+      "max_dark_bin": 0.03999999999999915,
+      "dark_bins_over_1": 0,
+      "max_clearness_toa_over_50": 0.7967147641427806,
+      "bins_above_toa": 0,
+      "unfetched_bins": 80,
+      "unfetched_not_dark": 0,
+      "peak_hour_min": 10,
+      "peak_hour_max": 16,
+      "tcdc_min": 0.0,
+      "tcdc_max": 100.0,
+      "t2m_c_min": 10.623125000000016,
+      "t2m_c_max": 46.76588948567712,
+      "hourly_rows": 1200,
+      "hourly_nan": 0
+    }
+  },
+  "full": {
+    "wall_seconds": 1122.9
+  },
+  "build": {
+    "target_days": 540,
+    "complete": 540,
+    "incomplete": {},
+    "availability_evidenced": 540,
+    "availability_share_of_complete": 1.0,
+    "not_evidenced": [],
+    "last_modified_lag_h": {
+      "min": 3.67,
+      "median": 3.76,
+      "p99": 4.06,
+      "max": 4.23
+    },
+    "fields": 16740,
+    "field_bytes": 13403302582,
+    "idx_bytes": 378759484,
+    "failed_attempts_logged": 2,
+    "final_failures_logged": 0,
+    "physical": {
+      "bins": 69120,
+      "negative_bins": 2199,
+      "min_raw_bin": -0.08000000000000007,
+      "flagged_negative_bins": 0,
+      "max_bin": 1076.5,
+      "bins_over_1400": 0,
+      "dark_bins": 12079,
+      "max_dark_bin": 0.0800000000000054,
+      "dark_bins_over_1": 0,
+      "max_clearness_toa_over_50": 0.8287093948406938,
+      "bins_above_toa": 0,
+      "unfetched_bins": 4320,
+      "unfetched_not_dark": 0,
+      "peak_hour_min": 8,
+      "peak_hour_max": 18,
+      "tcdc_min": 0.0,
+      "tcdc_max": 100.0,
+      "t2m_c_min": 8.322011718750048,
+      "t2m_c_max": 49.03366292317713,
+      "hourly_rows": 64800,
+      "hourly_nan": 0
+    }
+  }
+}

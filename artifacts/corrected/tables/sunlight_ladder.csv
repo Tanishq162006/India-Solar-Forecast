@@ -1,0 +1,9 @@
+step,label,model_family,mae,n,note
+baseline,Simple rule,ridge,2277.849894445063,2249,scaled persistence
+baseline,Simple rule,hgb,2277.849894445063,2249,scaled persistence
+lags,Past output only,ridge,2369.381795597691,2249,
+lags_forecast_sun,Plus forecast sunlight,ridge,1973.1674269494215,2249,"NOAA GFS sunlight, cloud, temperature"
+lags_perfect_sun,Perfect sunlight (impossible in practice),ridge,1546.3895910928868,2249,satellite sunlight for the target day itself
+lags,Past output only,hgb,2384.4148286246245,2249,
+lags_forecast_sun,Plus forecast sunlight,hgb,2149.3430923277147,2249,"NOAA GFS sunlight, cloud, temperature"
+lags_perfect_sun,Perfect sunlight (impossible in practice),hgb,1823.530121623376,2249,satellite sunlight for the target day itself

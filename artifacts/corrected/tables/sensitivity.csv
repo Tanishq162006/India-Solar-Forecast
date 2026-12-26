@@ -1,0 +1,65 @@
+check,model,n,mae,skill,note
+"primary (daylight, eligible)",persistence,2249,2312.773681636283,-0.015331908953433615,
+"primary (daylight, eligible)",median7,2249,2655.3700644730993,-0.16573531510951867,
+"primary (daylight, eligible)",scaled_persistence,2249,2277.849894445063,0.0,
+"primary (daylight, eligible)",ridge_lag,2249,2369.381795597691,-0.04018346484368651,
+"primary (daylight, eligible)",hgb_lag,2249,2384.4148286246245,-0.04678312405020146,
+"primary (daylight, eligible)",ridge_wx,2249,1973.1674269494215,0.13375879957615433,
+"primary (daylight, eligible)",hgb_wx,2249,2149.3430923277147,0.05641583426139485,
+"primary (daylight, eligible)",hgb_wx8,2249,2165.940997957345,0.04912917956561902,
+"negatives excluded, all hours",persistence,4087,1332.6018179593837,-0.012651912501423945,"primary target policy, 24 h"
+"negatives excluded, all hours",median7,4087,1523.4527905554196,-0.15768068238414923,"primary target policy, 24 h"
+"negatives excluded, all hours",scaled_persistence,4087,1315.9525020474493,0.0,"primary target policy, 24 h"
+"negatives excluded, all hours",ridge_lag,4087,1365.719562634462,-0.03781828030235257,"primary target policy, 24 h"
+"negatives excluded, all hours",hgb_lag,4087,1373.9211052179721,-0.04405068046174243,"primary target policy, 24 h"
+"negatives excluded, all hours",ridge_wx,4087,1147.18220070342,0.12824953870405276,"primary target policy, 24 h"
+"negatives excluded, all hours",hgb_wx,4087,1245.2257750727647,0.053745653330681153,"primary target policy, 24 h"
+"negatives excluded, all hours",hgb_wx8,4087,1254.9773603627034,0.0463353666563775,"primary target policy, 24 h"
+"negatives retained, all hours",persistence,4137,1317.595443558134,-0.012180569070303404,raw negative readings scored as observed
+"negatives retained, all hours",median7,4137,1506.6479804205946,-0.1574112658529816,raw negative readings scored as observed
+"negatives retained, all hours",scaled_persistence,4137,1301.7395154783073,0.0,raw negative readings scored as observed
+"negatives retained, all hours",ridge_lag,4137,1350.7844732684289,-0.03767647613593472,raw negative readings scored as observed
+"negatives retained, all hours",hgb_lag,4137,1358.815558647025,-0.04384597877690277,raw negative readings scored as observed
+"negatives retained, all hours",ridge_wx,4137,1134.8662628244101,0.12819250754063638,raw negative readings scored as observed
+"negatives retained, all hours",hgb_wx,4137,1231.6939125172544,0.053809231515350886,raw negative readings scored as observed
+"negatives retained, all hours",hgb_wx8,4137,1241.3051316550072,0.046425865624194596,raw negative readings scored as observed
+"implausible readings retained, daylight",persistence,2275,2578.986496703297,-0.008585926107028463,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",median7,2275,2952.030714285714,-0.1544754637801371,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",scaled_persistence,2275,2557.0320088222425,0.0,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",ridge_lag,2275,2663.984150458376,-0.041826672981460034,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",hgb_lag,2275,2670.6146838872723,-0.04441973142031386,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",ridge_wx,2275,2259.648378905125,0.11630031571411226,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",hgb_wx,2275,2429.5120186251274,0.04987031439463685,stuck and spike flags ignored in scoring
+"implausible readings retained, daylight",hgb_wx8,2275,2435.8503925661835,0.04739151322234514,stuck and spike flags ignored in scoring
+days with 3+ impossible night readings dropped,persistence,2197,2294.8776149294495,-0.009856951230601263,possible telemetry offset days
+days with 3+ impossible night readings dropped,median7,2197,2655.941490669094,-0.16874248934464653,possible telemetry offset days
+days with 3+ impossible night readings dropped,scaled_persistence,2197,2272.4779109882197,0.0,possible telemetry offset days
+days with 3+ impossible night readings dropped,ridge_lag,2197,2374.090597266649,-0.04471448799880373,possible telemetry offset days
+days with 3+ impossible night readings dropped,hgb_lag,2197,2385.0104043121974,-0.04951973032602153,possible telemetry offset days
+days with 3+ impossible night readings dropped,ridge_wx,2197,1968.2721649978782,0.1338652158154766,possible telemetry offset days
+days with 3+ impossible night readings dropped,hgb_wx,2197,2148.7368105403834,0.05445205863146352,possible telemetry offset days
+days with 3+ impossible night readings dropped,hgb_wx8,2197,2165.919355297156,0.046890909335495,possible telemetry offset days
+core hours 08-16,persistence,1557,2958.305378933847,-0.011711323423149844,
+core hours 08-16,median7,1557,3420.001210661529,-0.16960675378081835,
+core hours 08-16,scaled_persistence,1557,2924.06075769158,0.0,
+core hours 08-16,ridge_lag,1557,3033.7342782609603,-0.03750726460826437,
+core hours 08-16,hgb_lag,1557,3044.651594959049,-0.04124087946882127,
+core hours 08-16,ridge_wx,1557,2509.0251368776726,0.14193809746332364,
+core hours 08-16,hgb_wx,1557,2730.119333576039,0.06632605824122795,
+core hours 08-16,hgb_wx8,1557,2663.1053655813066,0.08924417573193189,
+no clipping at zero,persistence,2249,2312.773681636283,-0.015331908953433615,
+no clipping at zero,median7,2249,2655.3700644730993,-0.16573531510951867,
+no clipping at zero,scaled_persistence,2249,2277.849894445063,0.0,
+no clipping at zero,ridge_lag,2249,2369.381795597691,-0.04018346484368651,
+no clipping at zero,hgb_lag,2249,2384.456373509084,-0.04680136269031587,
+no clipping at zero,ridge_wx,2249,1973.175091014217,0.13375543497130737,
+no clipping at zero,hgb_wx,2249,2149.3430923277147,0.05641583426139485,
+no clipping at zero,hgb_wx8,2249,2165.940997957345,0.04912917956561902,
+archive timestamp proves run published before issue,persistence,2249,2312.773681636283,-0.015331908953433615,
+archive timestamp proves run published before issue,median7,2249,2655.3700644730993,-0.16573531510951867,
+archive timestamp proves run published before issue,scaled_persistence,2249,2277.849894445063,0.0,
+archive timestamp proves run published before issue,ridge_lag,2249,2369.381795597691,-0.04018346484368651,
+archive timestamp proves run published before issue,hgb_lag,2249,2384.4148286246245,-0.04678312405020146,
+archive timestamp proves run published before issue,ridge_wx,2249,1973.1674269494215,0.13375879957615433,
+archive timestamp proves run published before issue,hgb_wx,2249,2149.3430923277147,0.05641583426139485,
+archive timestamp proves run published before issue,hgb_wx8,2249,2165.940997957345,0.04912917956561902,

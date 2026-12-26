@@ -1,0 +1,31 @@
+{
+ "days": 496,
+ "complete": 496,
+ "published_before_issue": 496,
+ "incomplete": {},
+ "field_bytes": 12326980564,
+ "seconds": 1074,
+ "physical": {
+  "bins": 63488,
+  "negative_bins": 1974,
+  "min_raw_bin": -0.0800000000000125,
+  "flagged_negative_bins": 0,
+  "max_bin": 1073.06,
+  "bins_over_1400": 0,
+  "dark_bins": 10766,
+  "max_dark_bin": 0.0800000000000054,
+  "dark_bins_over_1": 0,
+  "max_clearness_toa_over_50": 0.8243370737557396,
+  "bins_above_toa": 0,
+  "unfetched_bins": 3968,
+  "unfetched_not_dark": 0,
+  "peak_hour_min": 8,
+  "peak_hour_max": 18,
+  "tcdc_min": 0.0,
+  "tcdc_max": 100.0,
+  "t2m_c_min": 7.706396484375034,
+  "t2m_c_max": 47.884997558593795,
+  "hourly_rows": 59520,
+  "hourly_nan": 0
+ }
+}

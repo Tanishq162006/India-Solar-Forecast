@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# private files: never track or deploy
+data/raw/research_context/
+# large / re-creatable
+data/weather/cache/
+*.grib2
+!data/raw/operational_gate/gfsrange.grib2
+.env
+.streamlit/secrets.toml
+# prices originating from IEX: rebuild with scripts/fetch_prices.py, do not redistribute
+data/raw/prices/India_IEX_*.csv
+data/prices/dam_blocks.parquet
+data/prices/dam_hourly.parquet
+# 15-minute Grid-India compilation without a stated licence
+data/raw/blind/
+
+# hourly values derived from a source that states no licence
+artifacts/blind/predictions.parquet
+*.log

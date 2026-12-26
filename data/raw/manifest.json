@@ -1,0 +1,29 @@
+{
+  "target_source": "https://doi.org/10.17632/y58jknpgs8.2",
+  "target_sha256": "482dad0c4d47a4e6ed284e41a3b1f5005c397ca149ea5bba121b111e7ed79467",
+  "weather_url": "https://single-runs-api.open-meteo.com/v1/forecast",
+  "model": "ecmwf_ifs",
+  "requested_run": "2024-07-01T00:00Z",
+  "locations": [
+    [
+      26.9,
+      70.9
+    ],
+    [
+      23.0,
+      72.6
+    ],
+    [
+      11.0,
+      77.0
+    ]
+  ],
+  "weather_vars": [
+    "shortwave_radiation",
+    "cloud_cover",
+    "temperature_2m"
+  ],
+  "forecast_days": 3,
+  "timezone": "GMT",
+  "pilot": "Development date July 2, 2024; target timezone assumed IST and timestamp semantics unverified. Shortwave radiation uses equal-overlap approximation to preceding-hour mean on shifted UTC bins; other weather variables linearly interpolated. Solar MW instantaneous versus interval average unclear. Baseline June 30 profile. No score or performance claim; negative raw values preserved and flagged. Weather run archive may include retrospective hindcasts, verify availability provenance before claiming operational replay. Location weights/representativeness unverified."
+}

@@ -1,5 +1,5 @@
-# Interface contract
-Python: `.venv/bin/python` with `PYTHONPATH=src` (libraries are installed globally; the venv sees them). Package `isf`; config `config/experiment.yaml` via `isf.load_config()`. All timestamps in artifacts are naive IST labels unless the name ends in `_utc`. Power in MW. IST is an assumption, never call it verified.
+# Data dictionary
+Files and columns saved by the pipeline. Timestamps are IST labels without a time zone marker unless the name ends in `_utc`; IST was confirmed later by comparison with 15-minute readings (see `docs/blind_test_plan.md`). Power is in MW. Settings are in `config/experiment.yaml`.
 
 ## Weather -> data/weather/
 - `gfs_points.parquet`: raw extracted values. run_date, lead, var (dswrf|tcdc|t2m), step_start, step_end, site, value (native units), last_modified_utc, sha256, bytes.
@@ -20,12 +20,12 @@ Python: `.venv/bin/python` with `PYTHONPATH=src` (libraries are installed global
 - `tables/scheduling.csv`: ratio, tau, schedule, rows_set, mean_loss, short_loss, excess_loss, reduction_vs_baseline, lo, hi, n.
 - `tables/allocation.csv`: ratio, schedule, alpha_short, alpha_excess, developer, buyer_grid, total.
 - `tables/sensitivity.csv`: check, model, n, mae, skill, note.
-Functions for live recomputation: `isf.scheduling`.
+The scheduling functions are in `isf.scheduling`.
 
-Notes added after implementation: `hgb_wx8` is an exploratory extra point model. Predictions also hold `scale`, `implausible`, `availability_evidenced`, `u__{model}` (unclipped point) and `crossed__{model}`. Without weather only the `all` row set exists; `_wx` models appear only in `common`. `reliability.csv` and `coverage_by.csv` use the common daylight rows (all, without weather). In `scheduling.csv`, `reduction_vs_baseline`, `lo`, `hi` are fractions and schedule names are text. `summary.weather_gate` is "passed" or "not available". `audit.json` and `freeze.json` are described by `isf.pipeline`.
+Notes: `hgb_wx8` is an exploratory extra point model. Predictions also hold `scale`, `implausible`, `availability_evidenced`, `u__{model}` (unclipped point) and `crossed__{model}`. Without weather only the `all` row set exists; `_wx` models appear only in `common`. `reliability.csv` and `coverage_by.csv` use the common daylight rows (all, without weather). In `scheduling.csv`, `reduction_vs_baseline`, `lo`, `hi` are fractions and schedule names are text. `summary.weather_gate` is "passed" or "not available". `audit.json` and `freeze.json` are described by `isf.pipeline`.
 
 ## Sunlight chain (added after the 2025 scores were seen; descriptive, changes no model) -> artifacts/tables/
-Story: tomorrow's sunlight is forecast (NOAA GFS) -> sunlight is converted to expected generation (the models) -> the country plans. "Sunlight" = surface downward shortwave radiation, W/m2, unweighted mean of the 3 primary sites. "Satellite" = NASA POWER hourly (CERES-based) estimate at the same points: a check, never a model input, itself an estimate and not ground truth.
+"Sunlight" = surface downward shortwave radiation, W/m2, unweighted mean of the 3 primary sites. "Satellite" = NASA POWER hourly (CERES-based) estimate at the same points: a check, never a model input, itself an estimate and not ground truth.
 - `sunlight_hourly.csv`: test period, hours 5..19. target_ts, target_date, hour, sun_forecast, sun_satellite (may be NaN), sun_rajasthan, sun_gujarat, sun_tamil_nadu (forecasts by site).
 - `sunlight_daily.csv`: one row per target day, 2024-01-16..2025-06-24. target_date, period (development|test), sun_forecast, sun_satellite (daylight means, W/m2), gen_mw (daylight mean of eligible readings), gen_rel (gen_mw / trailing 7-day level known at issue, 1 = like the last week), sun_rel (sun_forecast / mean forecast for days T-2..T-8, 1 = like the last week).
 - `sunlight_skill.csv`: site (rajasthan|gujarat|tamil_nadu|mean of 3), period, method (GFS forecast|persistence (2 days earlier)), n, mae, bias, rmse, corr, mean_obs. Daylight hours 6..18, against satellite.
@@ -51,7 +51,7 @@ theme, citation, year, url, finding (one plain sentence), relevance (one plain s
 - `paths_daily.csv`: 2025 days: target_date, model, actual_mean, actual_ramp, mean_q10/50/90, ramp_q10/50/90.
 
 ## Timing correction and blind test
-- `artifacts/` = original frozen study (labels assumed centred on the hour). `artifacts/corrected/` = same files, same rules, corrected timing (label h = mean of h:00 to h+1:00 IST). **Use `artifacts/corrected/` for every display**; the original appears only where the two are compared.
+- `artifacts/` = original frozen study (labels assumed centred on the hour). `artifacts/corrected/` = same files, same rules, corrected timing (label h = mean of h:00 to h+1:00 IST). The dashboard and report use `artifacts/corrected/`; the original appears only where the two are compared.
 - `artifacts/blind/` = one scoring on 25 June 2025 - 2 November 2026 (rules: docs/blind_test_plan.md). `summary.json`: first, last, days, days_scored, hours_scored, dropped{}, winners{}, mean_output_mw, max_output_mw.
   - `predictions.parquet`: target_ts, target_date, hour, issue_ts, daylight, y_raw, eligible, has_weather, flags, p__persistence, p__median7, p__scaled_persistence, p__{ridge_lag|ridge_wx|hgb_lag|hgb_wx|hgb_wx8|winner}@{original|corrected}, p__winner_monthly@corrected (secondary), q__{hgb_lag|hgb_wx}__{10|20|33|50|90}@{variant} (calibrated), qraw__ likewise (uncalibrated).
   - `tables/point_metrics.csv`: rows_set (all | monsoon (June-September) | other months | 2025Q2 ...), model, n, n_days, mae, rmse, bias, ramp_mae, skill, mae_share (MAE / mean output), mean_output.

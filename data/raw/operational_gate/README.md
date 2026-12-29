@@ -1,12 +1,22 @@
-# Operational GFS data gate (2026-12-26)
+# Check of an archived GFS forecast
 
-Verified one actual range request and decoded a single operational weather field; no model training or full-day verification.
+One field was downloaded from the public NOAA archive on 26 December 2026 to confirm that a past forecast can be recovered as it was issued.
 
-- NOAA AWS source: https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240701/00/atmos/gfs.t00z.pgrb2.0p25.f025
-- Both +24h and +25h .idx files fetched successfully. Each has TMP at 2 m as an instantaneous forecast; TCDC entire atmosphere instantaneous and average products; DSWRF surface average. +24h DSWRF averages +18..24, +25h averages +24..25. Do not equate lead with averaging duration.
-- +25h DSWRF bytes 467977572–468785694 inclusive. HTTP 206, 808123 bytes, file total 545935933, S3 last modified 2024-07-01 03:44:23 GMT. SHA256 884f1b8bf41fadfd5118df6efcd92b89f6e4052c3a29948bd39ecd69ddc8cde9.
-- Installed GDAL CLI decodes field as operational US-NCEP forecast initialized 2024-07-01 00 UTC, valid 2024-07-02 01 UTC, with forecast seconds 86400 (interval start +24h) and PDT 8 metadata. 0.25 degree 1440x721 grid; W/m2. Nearest cell values for (lon,lat)=(70.9,26.9), (72.6,23.0), (77.0,11.0): 10.18, 0.42, 0.66 W/m2. Run availability timestamp is evidenced for this one file, not the whole archive.
-- Reproduce: curl -H 'Range: bytes=467977572-468785694' URL, require status 206 and exact length; gdalinfo -json field.grib2; gdallocationinfo -wgs84 -valonly field.grib2 LON LAT. Preserve full index, range, headers and GRIB metadata. Only expand after checking the full day's lead coverage and interval semantics; use disjoint means from nested windows only when metadata proves their common start and durations. No global GRIB downloads necessary.
+- Source: <https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20240701/00/atmos/gfs.t00z.pgrb2.0p25.f025>, bytes 467977572-468785694 (808,123 bytes, HTTP 206).
+- Last modified on the server: 1 July 2024 03:44:23 GMT. SHA-256 `884f1b8bf41fadfd5118df6efcd92b89f6e4052c3a29948bd39ecd69ddc8cde9`.
+- Contents: downward shortwave radiation at the surface, run of 1 July 2024 00 UTC, averaged over forecast hours 24 to 25, on a 0.25 degree grid.
+- Nearest cells at (lon, lat) (70.9, 26.9), (72.6, 23.0) and (77.0, 11.0): 10.18, 0.42 and 0.66 W/m2.
 
-## Target check
-Source: Grid India presentation, https://forumofregulators.gov.in/Data/Meetings/Minutes/91.pdf#page=16, directly inspected page 16 image. May 30 2024 peak solar-hours snapshot 14:57 local, all-India demand 250070 MW, solar 42671 MW. Actual workbook rows (13:00 243253.22 demand/48891.49 solar; 14:00 248688.24/45161.19; 15:00 245870.66/37888.31; 16:00 238305.10/27191.87) corroborate local-clock and magnitude plausibility but not interval definitions or exact totals. Summing raw hourly solar MW and dividing by 1000 gives 320.691 (May17), 409.240 (May30), 407.949 (May31) under hypothetical hour-duration assumption. CEA daily report retrieval failed; do not claim those totals independently verified or compare to unverified table numbers. Retain MW metrics and simulated penalty, do not claim MWh or rupee costs unless target semantics verified.
+GFS radiation averages do not all cover one hour: the field at +24 h averages hours 18 to 24, the one at +25 h averages hours 24 to 25. Hourly means are therefore derived from the averaging period stated in each file.
+
+To repeat the check:
+
+```bash
+curl -H 'Range: bytes=467977572-468785694' -o field.grib2 URL
+gdalinfo -json field.grib2
+gdallocationinfo -wgs84 -valonly field.grib2 LON LAT
+```
+
+## Size of the solar readings
+
+A [Grid-India presentation](https://forumofregulators.gov.in/Data/Meetings/Minutes/91.pdf#page=16) (page 16) gives 42,671 MW of solar output and 250,070 MW of demand at 14:57 on 30 May 2024. The workbook has 45,161 and 248,688 MW at 14:00, and 37,888 and 245,871 MW at 15:00, so its clock and size are plausible.

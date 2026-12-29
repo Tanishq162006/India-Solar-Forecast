@@ -43,7 +43,7 @@ The pages of the 1978 article and the authors of the 2010 article are missing fr
 | ECMWF [open data](https://ecmwf.int/en/forecasts/datasets/open-data) and [CAMS forecasts](https://www.ecmwf.int/node/37307) | Pages read | ECMWF keeps about the last 12 runs on its own site. The depth of cloud copies and the start of the CAMS forecast archive were not confirmed. |
 | *Indian Energy Generation Observatory*, [IEEE DataPort](https://ieee-dataport.org/documents/indian-energy-generation-observatory-multi-source-dataset-energy-generation-power-supply) | Page read | Covers October 2025 to October 2026. Licence not stated; files not opened. |
 | *Historical data of photovoltaic energy generation in India*, [IEEE DataPort](https://ieee-dataport.org/documents/historical-data-photovoltaic-pv-energy-generation-india) | Page read | A 72 kWp plant in Karnataka. Subscription required; a commenter reports that no data file is available. |
-| Grid-India presentation in [Forum of Regulators meeting 91](https://forumofregulators.gov.in/Data/Meetings/Minutes/91.pdf#page=16) | Checked in the project's data gate (`data/raw/operational_gate/README.md`), not again here | Supports the clock and scale of the workbook. Does not establish the time zone or interval convention. |
+| Grid-India presentation in [Forum of Regulators meeting 91](https://forumofregulators.gov.in/Data/Meetings/Minutes/91.pdf#page=16) | Checked at the start of the project (`data/raw/operational_gate/README.md`), not again here | Supports the clock and scale of the workbook. Does not establish the time zone or interval convention. |
 
 ## Context
 

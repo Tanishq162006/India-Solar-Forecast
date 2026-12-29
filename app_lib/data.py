@@ -1,4 +1,4 @@
-"""Read-only access to the saved results described in docs/CONTRACT.md."""
+"""Read-only access to the saved results described in docs/data_dictionary.md."""
 import json
 import os
 from dataclasses import dataclass

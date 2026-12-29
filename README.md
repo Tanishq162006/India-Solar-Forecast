@@ -147,7 +147,7 @@ Without step 1, the pipeline still trains and evaluates the lag-only models. `tr
 | `app.py`, `app_lib/` | Streamlit dashboard |
 | `artifacts/` | Frozen models, hourly test forecasts, tables, figures |
 | `data/raw/` | Original workbook with checksum, and data-gate evidence |
-| `docs/` | Report, references, interface contract |
+| `docs/` | Report, references, plans, data dictionary |
 | `tests/` | Tests for parsing, leakage, metrics, bootstrap and scheduling |
 
 ## Limitations
@@ -167,7 +167,7 @@ Without step 1, the pipeline still trains and evaluates the lag-only models. `tr
 - **Electricity prices:** Ullah et al. (2025), <https://doi.org/10.17632/s54n4tyyz4.3>, CC BY 4.0, and monthly reports of the Central Electricity Regulatory Commission. Block prices originate from IEX and are excluded from Git; `scripts/fetch_prices.py` rebuilds them.
 - **Weather:** NOAA Global Forecast System (GFS), accessed December 2026 from <https://registry.opendata.aws/noaa-gfs-bdp-pds>. Open data, attribution requested. The files here are extracted and transformed values, not original NOAA data, and NOAA does not endorse this project.
 - **Satellite sunlight:** hourly surface shortwave radiation from the NASA POWER project (<https://power.larc.nasa.gov>), accessed December 2026. Used as a check, never as a forecast input.
-- **Development fixture:** `data/raw/weather_sample.json` comes from the [Open-Meteo Single Runs API](https://open-meteo.com/en/docs/single-runs-api) (ECMWF IFS). It may be a retrospective hindcast and is not used in any result. Check its licence before redistributing it.
+- **Development fixture:** `data/raw/weather_sample.json` comes from the [Open-Meteo Single Runs API](https://open-meteo.com/en/docs/single-runs-api) (ECMWF IFS). It may be a retrospective hindcast and is not used in any result. Weather data by Open-Meteo.com, [CC BY 4.0](https://open-meteo.com/en/licence).
 - **Related paper:** Jain, T. (2026), unpublished coursework, not distributed.
 
 Other sources, and how each was checked, are listed in [docs/references.md](docs/references.md).

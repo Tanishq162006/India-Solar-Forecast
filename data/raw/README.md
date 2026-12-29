@@ -1,13 +1,9 @@
-# India Solar Forecast — data feasibility pilot (26 December 2026)
+# Raw data
 
-This is an initial development data package, NOT a trained model or operational forecasting claim. It contains enough material to reproduce the first data join and build a weather-free persistence baseline.
+- `raw_2024_2025.xlsx`: hourly national demand, solar and wind for India, 1 January 2024 to 24 June 2025. Mukherjee, D., Kalita, K., & Kumar, S. (2025), Mendeley Data V2, <https://doi.org/10.17632/y58jknpgs8.2>, CC BY 4.0. The workbook is unchanged and its SHA-256 matches the publisher's (`manifest.json`).
+- `weather_sample.json`: Open-Meteo Single Runs API, ECMWF IFS run of 1 July 2024 00:00 UTC, 72 hours at three places. CC BY 4.0. It may be a retrospective hindcast and is not used in any result.
+- `development_replay_2024-07-02.csv`: 24 hours of solar output joined to that sample, an early check of the data join. Its timing follows the first assumption about hour labels.
+- `operational_gate/`: one archived GFS field, used to check that past forecasts can be recovered as issued.
+- `prices/`: monthly market reports of the Central Electricity Regulatory Commission and the country file of Ullah et al. (2025), <https://doi.org/10.17632/s54n4tyyz4.3>. Sources and checksums are in `prices/manifest.json`.
 
-Files:
-- raw_2024_2025.xlsx: Mukherjee, Debanjan; Kalita, Karuna; Kumar, Subhash (2025), Electricity Demand, Solar and Wind Generation Data (September 2021–June 2025) of India at 1-hour interval, Mendeley Data V2, DOI 10.17632/y58jknpgs8.2, https://data.mendeley.com/datasets/y58jknpgs8/2 . CC BY 4.0. Original workbook unchanged. Downloaded file SHA-256 matches publisher metadata (manifest.json).
-- weather_sample.json: Open-Meteo Single Runs API / ECMWF IFS, initialization 2024-07-01 00:00 UTC, 72 hours, three proxy locations. https://open-meteo.com/en/docs/single-runs-api . Preserve attribution and verify redistribution/model licensing before public release. The 2024 archive may contain retrospective hindcasts, so this must not be represented as contemporaneously published operational forecasts without provenance verification.
-- development_replay_2024-07-02.csv: 24 joined development rows, with raw solar MW, June 30 same-hour persistence baseline, availability and weather forecast fields, and negative-reading flag. Timezone Asia/Kolkata is a provisional assumption, weather radiation uses preceding-hour overlap approximation; source interval meaning is not yet established. Two target values are negative and left untouched. No metrics or final holdout results.
-- manifest.json: data provenance and pilot assumptions.
-
-Audit: workbook Report, 12,990 non-header rows including six footer rows; after strict day-first timestamp parsing, 12,984 consecutive hourly records, 2024-01-01 00:00 to 2025-06-24 23:00. No duplicates, missing hours or missing solar values. 499 negative values (3.84%), 202 exact zeros; valid timestamp-row minimum -69.76 MW, maximum 64,701.19 MW. Header is Solar (MW), but neither timezone nor instantaneous-vs-average interpretation is established. Do not sum to MWh without confirming interval semantics; retain raw readings, flag questionable readings with a declared eligibility rule. No score claimed. Original source footer extrema refer to something different than the selected hourly rows; do not include footer in calculation.
-
-Next: confirm availability and timestamp semantics, verify operational-weather provenance and coverage, define chronological split and target eligibility before training. The planned experiment tests fixed-origin weather as an incremental input over identical lag-only models. Data and development sample do not establish forecast skill.
+The workbook holds 12,984 consecutive hourly records with no duplicates or gaps, followed by six footer rows. Of these, 499 are negative (3.84%) and 202 are exactly zero. Raw values are kept; the rules for flagging readings are in `config/experiment.yaml`.

@@ -7,7 +7,7 @@ authors:
   given-names: Tanishq
 repository-code: https://github.com/Tanishq162006/India-Solar-Forecast
 license: MIT
-date-released: '2026-12-28'
+date-released: '2026-12-29'
 preferred-citation:
   type: report
   title: 'From tomorrow''s sunlight to tomorrow''s power: day-ahead forecasting of India''s national solar generation'

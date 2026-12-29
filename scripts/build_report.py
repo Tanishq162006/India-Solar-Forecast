@@ -19,7 +19,11 @@ NAMES = {"persistence": "Persistence", "median7": "7-day median", "scaled_persis
          "ridge_lag": "Ridge, lags only", "ridge_wx": "Ridge + weather", "hgb_lag": "Boosted trees, lags only",
          "hgb_wx": "Boosted trees + weather", "hgb_wx8": "Boosted trees + weather, 8 points"}
 SIMPLE = ["persistence", "median7", "scaled_persistence"]
-HEADER = r"""\usepackage{etoolbox,titling}
+HEADER = r"""\usepackage{etoolbox,titling,fancyhdr}
+% copyright line at the foot of the first page
+\fancypagestyle{firstpage}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[L]{\footnotesize\textcopyright\ 2026 Tanishq Jain. All rights reserved.}\fancyfoot[C]{\thepage}}
+\AtBeginDocument{\apptocmd{\maketitle}{\thispagestyle{firstpage}}{}{}}
 \setlength{\droptitle}{-4.5em}
 \AtBeginEnvironment{enumerate}{\footnotesize}
 \makeatletter

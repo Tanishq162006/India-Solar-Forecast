@@ -2,6 +2,7 @@
 title: "From tomorrow's sunlight to tomorrow's power: day-ahead forecasting of India's national solar generation"
 author: "{{ author }}"
 date: "{{ build_date }}"
+rights: "© 2026 {{ author }}. All rights reserved."
 ---
 <!-- Rendered by scripts/build_report.py. Edit docs/report.template.md and docs/results_prose.md, not docs/report.md. -->
 

@@ -1,7 +1,8 @@
 ---
 title: "From tomorrow's sunlight to tomorrow's power: day-ahead forecasting of India's national solar generation"
 author: "Tanishq Jain"
-date: "28 December 2026"
+date: "29 December 2026"
+rights: "© 2026 Tanishq Jain. All rights reserved."
 ---
 <!-- Rendered by scripts/build_report.py. Edit docs/report.template.md and docs/results_prose.md, not docs/report.md. -->
 

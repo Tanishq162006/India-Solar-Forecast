@@ -109,6 +109,8 @@ Without step 1, the pipeline still trains and evaluates the lag-only models. `tr
 
 ## Data, licences and citations
 
+The code is released under the [MIT License](LICENSE). It does not cover the data, which keeps the terms of its sources:
+
 - **Generation:** Mukherjee, D., Kalita, K., & Kumar, S. (2025). *Electricity Demand, Solar and Wind Generation Data (September 2021–June 2025) of India at 1-hour interval* (V2). Mendeley Data. <https://doi.org/10.17632/y58jknpgs8.2>. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The workbook is unmodified; flags and derived tables were added by this project.
 - **Blind-test readings:** 15-minute national solar output compiled from Grid-India daily reports by <https://github.com/insightLegion/india-renewable-power-research>. No licence is stated, so the file and the hourly forecasts paired with its readings (`artifacts/blind/predictions.parquet`) are excluded from Git; its checksum is in `docs/blind_test_plan.md`.
 - **Electricity prices:** Ullah et al. (2025), <https://doi.org/10.17632/s54n4tyyz4.3>, CC BY 4.0, and monthly reports of the Central Electricity Regulatory Commission. Block prices originate from IEX and are excluded from Git; `scripts/fetch_prices.py` rebuilds them.
